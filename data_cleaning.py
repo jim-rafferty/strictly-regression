@@ -4,10 +4,10 @@ import os, sys
 def main():
 
     data_out = "Couple,Score,Dance,Music,Result,Series,Week\n"
-    for season_index in range(1, 19):
+    for season_index in range(1, 24):
         f = "season{}.csv".format(season_index)
         # extra column in s9 and s12
-        with open(f, "r") as file:
+        with open(f, "r", encoding="cp1252") as file:
             week_index = 0
             
             for line in file:
